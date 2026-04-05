@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price": "$200",
+        "image": "images/burger.png"
+    },
+
+    {
+        "id": 2,
+        "name": "Cheese Pizza",
+        "price": "$100",
+        "image": "images/pizza.png"
+    },
+
+    {
+        "id": 3,
+        "name": "Spaghetti",
+        "price": "$250",
+        "image": "images/spaghetti.png"
+    },
+
+    {
+        "id": 4,
+        "name": "Spring-roll",
+        "price": "$70",
+        "image": "images/spring-roll.png"
+    },
+
+    {
+        "id": 5,
+        "name": "Sandwich",
+        "price": "$10",
+        "image": "images/sandwich.png"
+    },
+
+    {
+        "id": 6,
+        "name": "Chicken-roll",
+        "price": "$20",
+        "image": "images/chicken-roll.png"
+    },
+
+    {
+        "id": 7,
+        "name": "Lasagna",
+        "price": "$77",
+        "image": "images/lasagna.png"
+    },
+
+    {
+        "id": 8,
+        "name": "Fried-chicken",
+        "price": "$90",
+        "image": "images/fried-chicken.png"
+    }
+]
